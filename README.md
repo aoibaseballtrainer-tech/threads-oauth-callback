@@ -2,9 +2,7 @@
 
 「AIで別事業を作る」講座 第2回｜Meta for Developers の Threads API で必要な3つのコールバックURLを **1クリックでデプロイ** するためのテンプレ。
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FREPLACE_ME%2Fthreads-oauth-callback)
-
-> ⚠️ 上のボタンは GitHub に push して URL を差し替えてから使えるようになります（後述）
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Faoibaseballtrainer-tech%2Fthreads-oauth-callback)
 
 ---
 
