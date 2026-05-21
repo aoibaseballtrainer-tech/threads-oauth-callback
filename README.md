@@ -28,6 +28,16 @@ Vercelにデプロイすると、以下のURLが手に入ります（`your-app` 
 | アンインストール | `https://your-app.vercel.app/uninstall` |
 | 削除 | `https://your-app.vercel.app/delete` |
 
+### 講師がデプロイ済みの本番URL（受講生が直接使ってもOK）
+
+```
+https://threads-oauth-callback.vercel.app/redirect
+https://threads-oauth-callback.vercel.app/uninstall
+https://threads-oauth-callback.vercel.app/delete
+```
+
+自分でデプロイしなくても、上の3つをそのままMeta設定欄に貼って動きます。
+
 この3つを Meta for Developers のアプリ設定画面（**STEP 10**）にコピペするだけで、PDFの手順を最後まで通せます。
 
 `/redirect` には `?code=...` 付きでアクセスされると、認可コードを画面に表示します（万が一UIからトークンが取れないときの保険）。
